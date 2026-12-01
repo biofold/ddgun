@@ -40,7 +40,7 @@
 
 #### INSTALLATION
 
-     # Prerequired packages
+     # Required packages
        - numpy
        - biopython
 
@@ -94,7 +94,7 @@
 
 
     - Output Legend:
-        PDBFILE:   Inoput PDB File.
+        PDBFILE:   Input PDB File.
         CHAIN:     Input PDB File Chain.
         SEQFILE:   Input Sequence File.
         VARIANT:   Comma-separated protein variant in the format XPOSY 
@@ -105,3 +105,4 @@
         STABILITY: Stability change: Decrease/Increase/Neutral
         [SEQ/3D]:  Sequence/Structure-based predictions
 
+Last update: 2026-12-01
